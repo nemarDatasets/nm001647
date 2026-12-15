@@ -32,5 +32,6 @@
       "Name": "edfio",
       "Description": "24-bit BDF conversion with explicitly marked trailing zero padding to complete quarter-second BDF data records; no filtering or resampling."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001647"
 }

@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "The Effects of Cognitive–Perceptual Style on the Multilevel  Organization of Postural Control During Motor Imagery and Immersive Virtual Reality",
+  "description": "This derivative dataset provides four-channel surface EMG recordings (soleus, gastrocnemius medialis, gastrocnemius lateralis, tibialis anterior) from 54 participants during quiet standing with eyes open and closed, motor imagery of free fall, and an immersive virtual-reality fall simulation. It was created to examine how cognitive–perceptual style relates to the multilevel organization of postural control. The data were converted to 24-bit BDF from a Zenodo deposit, with no filtering or resampling.",
+  "methods_description": "Surface EMG was recorded at 2148 Hz from four leg muscles on the dominant leg, with four trials per participant (eyes open, eyes closed, motor imagery, virtual reality). Source tables were converted to 24-bit BDF with 0.25 s data records. Final records were zero-padded, and the padding is marked in the events files.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Iskarevskii, Grigorii": {
       "orcid": "0009-0009-9985-0286",
@@ -104,47 +109,6 @@
       ]
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.22643845",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.3390/bs16101907",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001647",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001647",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "The Effects of Cognitive–Perceptual Style on the Multilevel  Organization of Postural Control During Motor Imagery and Immersive Virtual Reality",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "emg"
-  ],
-  "resource_type_specific": "EMG Dataset",
-  "sizes": [
-    "325 MB (217 files)"
-  ],
-  "formats": [
-    ".bdf",
-    ".json",
-    ".md",
-    ".tsv"
-  ],
-  "description": "This dataset provides four-channel surface EMG recordings (soleus, gastrocnemius medialis, gastrocnemius lateralis, tibialis anterior) from 54 participants during quiet standing with eyes open and closed, motor imagery of free fall, and an immersive virtual reality fall simulation. It is a BDF conversion of a Zenodo deposit, built to examine how cognitive-perceptual style relates to the multilevel organization of postural control. All original samples are retained at 2148 Hz, with conversion padding marked explicitly in the event tables.",
-  "methods_description": "Surface EMG was recorded at 2148 Hz from four muscles of the dominant leg during standing (eyes open and closed), motor imagery of free fall, and a virtual-reality fall simulation. Source tables were converted to 24-bit BDF with zero padding to complete 0.25 s data records. No filtering, resampling, or normalization was applied.",
   "keywords": [
     {
       "term": "Electromyography",
@@ -167,5 +131,42 @@
       "term": "cognitive-perceptual style"
     }
   ],
-  "source_hash": "e7e7b7fb27138d48a272b9dd8dcf29056a58015444d6652cbc6e456b6fb097b5"
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.22643845",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3390/bs16101907",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001647",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001647",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "sizes": [
+    "325 MB (217 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "898f15d7925d7a7593edbde9774b42788fd1056560a3c41c9ee99c4cf7385a58"
 }

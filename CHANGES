@@ -1,0 +1,3 @@
+1.0.0 2026-12-15
+  - Initial BIDS EMG conversion of all 216 source time series from https://doi.org/10.5281/zenodo.22643845; 54 participants with EMG out of 55 in source metadata, retaining variable lengths, unspecified units and bad-channel status.
+  - Store signals as 24-bit BDF; mark trailing quarter-second record padding and retain original sample counts and unknown units.

@@ -1,0 +1,36 @@
+{
+  "Name": "The Effects of Cognitive–Perceptual Style on the Multilevel  Organization of Postural Control During Motor Imagery and Immersive Virtual Reality",
+  "BIDSVersion": "1.11.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Iskarevskii, Grigorii",
+    "Vinogradova, Elizaveta",
+    "Afanevich, Ivan",
+    "Ogarkov, Vladislav",
+    "Nikulina, Margarita",
+    "Zyuzya, Ekaterina",
+    "Fedianin, Artur",
+    "Onishchenko, Dmitry",
+    "Baltin, Maxim"
+  ],
+  "EthicsApprovals": [
+    "The study was conducted in accordance with the Declaration of Helsinki and was approved by the local Bioethics Committee of the Sirius Science and Technology University at its meeting on 11 June 2025."
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.22643845",
+      "URL": "https://zenodo.org/records/22643845"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.3390/bs16101907"
+  ],
+  "Version": "1.0.0",
+  "GeneratedBy": [
+    {
+      "Name": "edfio",
+      "Description": "24-bit BDF conversion with explicitly marked trailing zero padding to complete quarter-second BDF data records; no filtering or resampling."
+    }
+  ]
+}

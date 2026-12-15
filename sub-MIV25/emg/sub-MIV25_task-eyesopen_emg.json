@@ -1,0 +1,17 @@
+{
+  "TaskName": "eyesopen",
+  "TaskDescription": "Standing with open eyes",
+  "SamplingFrequency": 2148,
+  "PowerLineFrequency": "n/a",
+  "EMGChannelCount": 4,
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Dominant-leg muscle bellies; SENIAM placement as reported in the paper.",
+  "EMGReference": "n/a",
+  "Manufacturer": "Delsys",
+  "ManufacturersModelName": "Trigno Avanti",
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 62.75,
+  "RecordingType": "continuous",
+  "SourceSampleCount": 134730,
+  "TrailingPaddingSamples": 57
+}

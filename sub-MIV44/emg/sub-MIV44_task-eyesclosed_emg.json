@@ -1,0 +1,17 @@
+{
+  "TaskName": "eyesclosed",
+  "TaskDescription": "Standing with closed eyes",
+  "SamplingFrequency": 2148,
+  "PowerLineFrequency": "n/a",
+  "EMGChannelCount": 4,
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Dominant-leg muscle bellies; SENIAM placement as reported in the paper.",
+  "EMGReference": "n/a",
+  "Manufacturer": "Delsys",
+  "ManufacturersModelName": "Trigno Avanti",
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 59.5,
+  "RecordingType": "continuous",
+  "SourceSampleCount": 127460,
+  "TrailingPaddingSamples": 346
+}

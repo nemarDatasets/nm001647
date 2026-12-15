@@ -1,0 +1,5 @@
+{
+  "target_muscle": {
+    "Description": "Muscle corresponding to the source column name, from the source record and paper."
+  }
+}

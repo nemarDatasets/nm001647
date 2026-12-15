@@ -1,0 +1,17 @@
+{
+  "TaskName": "motorimagery",
+  "TaskDescription": "Standing while imagining free fall",
+  "SamplingFrequency": 2148,
+  "PowerLineFrequency": "n/a",
+  "EMGChannelCount": 4,
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Dominant-leg muscle bellies; SENIAM placement as reported in the paper.",
+  "EMGReference": "n/a",
+  "Manufacturer": "Delsys",
+  "ManufacturersModelName": "Trigno Avanti",
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 60.5,
+  "RecordingType": "continuous",
+  "SourceSampleCount": 129625,
+  "TrailingPaddingSamples": 329
+}

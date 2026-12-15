@@ -1,0 +1,17 @@
+{
+  "TaskName": "virtualreality",
+  "TaskDescription": "Standing during virtual-reality simulation of free fall",
+  "SamplingFrequency": 2148,
+  "PowerLineFrequency": "n/a",
+  "EMGChannelCount": 4,
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Dominant-leg muscle bellies; SENIAM placement as reported in the paper.",
+  "EMGReference": "n/a",
+  "Manufacturer": "Delsys",
+  "ManufacturersModelName": "Trigno Avanti",
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 60.0,
+  "RecordingType": "continuous",
+  "SourceSampleCount": 128880,
+  "TrailingPaddingSamples": 0
+}

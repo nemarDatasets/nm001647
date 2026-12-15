@@ -1,0 +1,5 @@
+name	type	units	sampling_frequency	target_muscle	status	status_description
+Sol	EMG	n/a	2148	Soleus	good	n/a
+GM	EMG	n/a	2148	Gastrocnemius medialis	good	n/a
+GL	EMG	n/a	2148	Gastrocnemius lateralis	good	n/a
+TA	EMG	n/a	2148	Tibialis anterior	good	n/a
